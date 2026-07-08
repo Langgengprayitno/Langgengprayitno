@@ -6,7 +6,7 @@
 
 ## 🙋 About Me
 
-- 🎓 Mahasiswa **Sistem Informasi** yang sedang menempuh skripsi
+- 🎓 Lulusan **Sistem Informasi** 
 - 💻 Web Developer dengan passion di **Full Stack Development**
 - 🔧 Terbiasa menyelesaikan masalah nyata lewat teknologi
 - 📍 Yogyakarta, Indonesia
